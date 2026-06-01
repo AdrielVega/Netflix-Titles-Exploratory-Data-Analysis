@@ -1,0 +1,15 @@
+# Dataset (grande, no se sube al repo)
+netflix_titles.csv
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# OS
+.DS_Store
+Thumbs.db
